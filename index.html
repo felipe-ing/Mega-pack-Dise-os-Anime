@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mega Pack Diseños Anime | +1000 Archivos Listos para Imprimir en Poleras y Tazas</title>
+    <meta name="description" content="Pack digital con +1000 diseños anime listos para imprimir en poleras y tazas. Archivos PNG, AI, PDF y PSD. Descarga instantánea. Dragon Ball, One Piece, Naruto, Marvel y más.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@700;800&display=swap" rel="stylesheet">
+    <style>
+        *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+        :root{
+            --bg:#07070d;--surface:#111119;--surface2:#1a1a26;--border:#252535;
+            --text:#f0f0f5;--text-muted:#7e7e9a;
+            --accent:#a855f7;--accent2:#ec4899;--accent3:#f97316;
+            --gradient:linear-gradient(135deg,#a855f7 0%,#ec4899 50%,#f97316 100%);
+            --glow:0 0 30px rgba(168,85,247,.35),0 0 60px rgba(168,85,247,.12);
+            --radius:16px;
+        }
+        html{scroll-behavior:smooth;font-size:16px}
+        body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+        img{max-width:100%;height:auto;display:block}
+        a{text-decoration:none;color:inherit}
+        .container{max-width:480px;margin:0 auto;padding:0 20px}
+        .gradient-text{background:var(--gradient);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+        .section{padding:56px 0}
+        .section-label{display:inline-block;padding:6px 14px;border-radius:50px;font-size:.65rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;background:rgba(168,85,247,.12);color:var(--accent);border:1px solid rgba(168,85,247,.25);margin-bottom:16px}
+        .section-title{font-family:'Space Grotesk',sans-serif;font-size:1.55rem;line-height:1.15;margin-bottom:12px}
+        .section-desc{color:var(--text-muted);font-size:.88rem;line-height:1.6}
+
+        /* ██████ CTA BUTTON ██████ */
+        .cta{
+            display:block;width:100%;padding:18px 24px;border:none;border-radius:14px;
+            font-family:'Inter',sans-serif;font-size:1rem;font-weight:800;letter-spacing:.3px;
+            color:#fff;cursor:pointer;text-align:center;position:relative;overflow:hidden;
+            background:var(--gradient);box-shadow:var(--glow);transition:transform .2s,box-shadow .2s;
+        }
+        .cta:hover{transform:translateY(-2px);box-shadow:0 0 50px rgba(168,85,247,.5)}
+        .cta:active{transform:scale(.97)}
+        .cta .ring{position:absolute;inset:0;border-radius:14px;animation:ring 2s infinite}
+        @keyframes ring{0%,100%{box-shadow:0 0 0 0 rgba(168,85,247,.45)}50%{box-shadow:0 0 0 10px rgba(168,85,247,0)}}
+        .cta-sub{display:block;text-align:center;font-size:.7rem;color:var(--text-muted);margin-top:10px}
+
+        /* ██████ TOPBAR ██████ */
+        .topbar{position:fixed;top:0;left:0;right:0;z-index:100;padding:10px 20px;background:rgba(7,7,13,.88);backdrop-filter:blur(20px);border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between}
+        .topbar-brand{font-family:'Space Grotesk',sans-serif;font-weight:800;font-size:1rem;display:flex;align-items:center;gap:8px}
+        .topbar-brand span{font-size:1.2rem}
+        /*
+        ╔══════════════════════════════════════════════════════════════╗
+        ║  🔗 HOTMART CHECKOUT — REEMPLAZA href="#" CON TU ENLACE    ║
+        ║  Busca todos los: href="TU_ENLACE_HOTMART_AQUI"            ║
+        ╚══════════════════════════════════════════════════════════════╝
+        */
+        .topbar-btn{padding:8px 16px;border-radius:50px;font-size:.7rem;font-weight:700;background:var(--gradient);color:#fff}
+
+        /* ██████ HERO ██████ */
+        .hero{padding:90px 0 0;text-align:center;position:relative}
+        .hero::before{content:'';position:absolute;top:-100px;left:50%;transform:translateX(-50%);width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(168,85,247,.1) 0%,transparent 65%);pointer-events:none}
+        .hero h1{font-family:'Space Grotesk',sans-serif;font-size:2rem;line-height:1.1;margin-bottom:14px}
+        .hero h1 em{font-style:normal;position:relative}
+        .hero h1 em::after{content:'';position:absolute;bottom:-2px;left:0;right:0;height:3px;background:var(--gradient);border-radius:2px}
+        .hero-subtitle{color:var(--text-muted);font-size:.9rem;line-height:1.6;margin-bottom:24px;max-width:380px;margin-left:auto;margin-right:auto}
+        .hero-img{border-radius:20px;margin:28px auto 0;box-shadow:0 20px 60px rgba(0,0,0,.6);border:1px solid var(--border)}
+        .hero-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:20px}
+        .hero-tags span{padding:5px 12px;border-radius:50px;font-size:.65rem;font-weight:600;background:var(--surface2);border:1px solid var(--border);color:var(--text-muted)}
+
+        /* ██████ STATS STRIP ██████ */
+        .stats{display:flex;justify-content:center;gap:28px;padding:24px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+        .stat{text-align:center}
+        .stat-num{font-family:'Space Grotesk',sans-serif;font-size:1.35rem;font-weight:800}
+        .stat-label{font-size:.6rem;color:var(--text-muted);text-transform:uppercase;letter-spacing:1.5px;margin-top:2px}
+
+        /* ██████ WHATS INCLUDED ██████ */
+        .include-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;margin-bottom:14px}
+        .include-card img{width:100%;height:200px;object-fit:cover}
+        .include-card .body{padding:20px}
+        .include-card h3{font-size:.95rem;font-weight:700;margin-bottom:6px}
+        .include-card p{font-size:.8rem;color:var(--text-muted);line-height:1.5}
+        .include-card .tag{display:inline-block;margin-top:10px;padding:4px 10px;border-radius:50px;font-size:.6rem;font-weight:700;background:rgba(168,85,247,.12);color:var(--accent)}
+
+        /* ██████ BENEFITS ██████ */
+        .benefits-grid{display:grid;gap:12px;margin-top:20px}
+        .benefit{display:flex;gap:14px;align-items:flex-start;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px 16px;transition:border-color .3s}
+        .benefit:hover{border-color:var(--accent)}
+        .benefit-icon{flex-shrink:0;width:42px;height:42px;border-radius:12px;background:rgba(168,85,247,.1);display:flex;align-items:center;justify-content:center;font-size:1.2rem}
+        .benefit h3{font-size:.88rem;font-weight:700;margin-bottom:3px}
+        .benefit p{font-size:.78rem;color:var(--text-muted);line-height:1.5}
+
+        /* ██████ CATEGORIES ██████ */
+        .cat-scroll{display:flex;gap:10px;overflow-x:auto;padding:20px 20px 4px;scroll-snap-type:x mandatory;-ms-overflow-style:none;scrollbar-width:none}
+        .cat-scroll::-webkit-scrollbar{display:none}
+        .cat-chip{flex-shrink:0;scroll-snap-align:center;padding:10px 18px;border-radius:50px;font-size:.78rem;font-weight:600;background:var(--surface);border:1px solid var(--border);white-space:nowrap;transition:all .25s}
+        .cat-chip:hover,.cat-chip.active{background:rgba(168,85,247,.15);border-color:var(--accent);color:var(--accent)}
+
+        /* ██████ TESTIMONIALS ██████ */
+        .review{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:20px;margin-bottom:12px;position:relative}
+        .review::before{content:'"';position:absolute;top:8px;right:16px;font-size:2.8rem;color:rgba(168,85,247,.1);font-family:serif;line-height:1}
+        .review-stars{color:#fbbf24;font-size:.8rem;letter-spacing:2px;margin-bottom:6px}
+        .review p{font-size:.82rem;line-height:1.6;color:var(--text-muted);font-style:italic;margin-bottom:10px}
+        .review-author{display:flex;align-items:center;gap:10px}
+        .review-avatar{width:34px;height:34px;border-radius:50%;background:var(--gradient);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.75rem;color:#fff}
+        .review-name{font-size:.78rem;font-weight:700}
+        .review-handle{font-size:.65rem;color:var(--text-muted)}
+
+        /* ██████ PRICING ██████ */
+        .pricing{background:var(--surface);border:2px solid var(--accent);border-radius:24px;padding:30px 22px;text-align:center;position:relative;overflow:hidden}
+        .pricing::before{content:'';position:absolute;top:-2px;left:-2px;right:-2px;height:4px;background:var(--gradient)}
+        .pricing-badge{position:absolute;top:14px;right:-30px;transform:rotate(45deg);padding:4px 42px;font-size:.55rem;font-weight:800;text-transform:uppercase;background:var(--gradient);letter-spacing:1.5px;color:#fff}
+        .pricing-old{font-size:.95rem;color:var(--text-muted);text-decoration:line-through}
+        .pricing-price{font-family:'Space Grotesk',sans-serif;font-size:2.8rem;font-weight:800;margin:4px 0}
+        .pricing-price .cur{font-size:1.1rem;vertical-align:super}
+        .pricing-desc{font-size:.8rem;color:var(--text-muted);margin-bottom:18px}
+        .pricing-list{list-style:none;text-align:left;margin-bottom:22px}
+        .pricing-list li{padding:9px 0;border-bottom:1px solid var(--border);font-size:.82rem;display:flex;align-items:center;gap:10px}
+        .pricing-list li::before{content:'✓';color:var(--accent);font-weight:800;font-size:.9rem}
+        .pricing-list li:last-child{border-bottom:none}
+
+        /* ██████ URGENCY ██████ */
+        .urgency{background:linear-gradient(90deg,rgba(236,72,153,.1),rgba(168,85,247,.1));border:1px solid rgba(236,72,153,.25);border-radius:14px;padding:16px;text-align:center;margin-bottom:18px}
+        .urgency p{font-size:.78rem;font-weight:600}
+        .urgency strong{color:var(--accent2)}
+        #timer{font-family:'Space Grotesk',sans-serif;font-size:1.25rem;font-weight:800;color:var(--accent2);display:block;margin-top:4px}
+
+        /* ██████ GUARANTEE ██████ */
+        .guarantee{display:flex;gap:14px;align-items:center;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:18px 16px;margin-top:16px}
+        .guarantee-icon{font-size:2rem;flex-shrink:0}
+        .guarantee h4{font-size:.85rem;font-weight:700;margin-bottom:2px}
+        .guarantee p{font-size:.75rem;color:var(--text-muted);line-height:1.5}
+
+        /* ██████ FAQ ██████ */
+        .faq{border-bottom:1px solid var(--border);padding:14px 0}
+        .faq-q{display:flex;justify-content:space-between;align-items:center;cursor:pointer;font-size:.88rem;font-weight:700}
+        .faq-q i{font-style:normal;transition:transform .3s;font-size:1.1rem;color:var(--accent)}
+        .faq-q.open i{transform:rotate(45deg)}
+        .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;font-size:.78rem;color:var(--text-muted);line-height:1.6}
+        .faq-a.open{max-height:200px;padding-top:10px}
+
+        /* ██████ FOOTER ██████ */
+        footer{text-align:center;padding:40px 20px;border-top:1px solid var(--border);font-size:.65rem;color:var(--text-muted)}
+
+        /* ██████ FLOATING CTA ██████ */
+        .float-cta{position:fixed;bottom:0;left:0;right:0;z-index:99;padding:10px 20px 18px;background:linear-gradient(transparent,var(--bg) 30%);opacity:0;transform:translateY(100%);transition:all .3s;pointer-events:none}
+        .float-cta.show{opacity:1;transform:translateY(0);pointer-events:all}
+
+        /* ██████ ANIMATIONS ██████ */
+        .reveal{opacity:0;transform:translateY(28px);transition:opacity .5s ease,transform .5s ease}
+        .reveal.in{opacity:1;transform:translateY(0)}
+
+        /* ██████ RESPONSIVE — TABLET (≥540px) ██████ */
+        @media(min-width:540px){
+            .container{max-width:520px}
+            .hero h1{font-size:2.4rem}
+            .benefits-grid{grid-template-columns:1fr 1fr}
+        }
+
+        /* ██████ RESPONSIVE — TABLET LANDSCAPE (≥768px) ██████ */
+        @media(min-width:768px){
+            .container{max-width:700px;padding:0 32px}
+            .section{padding:72px 0}
+            .section-title{font-size:1.9rem}
+            .hero{padding-top:110px}
+            .hero h1{font-size:2.8rem}
+            .hero-subtitle{font-size:1rem;max-width:500px}
+            .hero-img{max-width:600px}
+            .stats{gap:48px;padding:30px 0}
+            .stat-num{font-size:1.6rem}
+            .include-cards-wrap{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+            .include-card{margin-bottom:0}
+            .include-card img{height:220px}
+            .benefits-grid{grid-template-columns:1fr 1fr;gap:16px}
+            .reviews-wrap{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+            .review{margin-bottom:0}
+            .reviews-wrap .review:last-child{grid-column:1/-1}
+            .cat-scroll{flex-wrap:wrap;justify-content:center;overflow-x:visible;padding:20px 32px 4px}
+            .cat-chip{flex-shrink:1}
+            .pricing{padding:40px 36px}
+            .pricing-price{font-size:3.2rem}
+            .cta{max-width:420px;margin-left:auto;margin-right:auto}
+            .cta-sub{max-width:420px;margin-left:auto;margin-right:auto}
+            .float-cta{padding:12px 32px 20px}
+            .float-cta .cta{max-width:420px;margin:0 auto}
+            .topbar{padding:12px 32px}
+            .guarantee{max-width:420px;margin-left:auto;margin-right:auto;margin-top:20px}
+            .urgency{max-width:420px;margin-left:auto;margin-right:auto;margin-bottom:24px}
+            footer{padding:50px 32px}
+        }
+
+        /* ██████ RESPONSIVE — DESKTOP (≥1024px) ██████ */
+        @media(min-width:1024px){
+            .container{max-width:900px;padding:0 40px}
+            .section{padding:88px 0}
+            .section-title{font-size:2.1rem}
+            .section-desc{font-size:.95rem}
+            .hero{padding-top:120px}
+            .hero h1{font-size:3.2rem}
+            .hero-subtitle{font-size:1.05rem;max-width:560px}
+            .hero-img{max-width:700px}
+            .hero-tags span{font-size:.72rem;padding:6px 16px}
+            .stats{gap:64px;padding:36px 0}
+            .stat-num{font-size:1.8rem}
+            .stat-label{font-size:.65rem}
+            .include-card img{height:260px}
+            .include-card .body{padding:24px}
+            .include-card h3{font-size:1.05rem}
+            .include-card p{font-size:.85rem}
+            .benefits-grid{grid-template-columns:1fr 1fr 1fr;gap:16px}
+            .benefit{padding:22px 20px}
+            .benefit h3{font-size:.92rem}
+            .reviews-wrap{grid-template-columns:1fr 1fr 1fr}
+            .reviews-wrap .review:last-child{grid-column:auto}
+            .review p{font-size:.85rem}
+            .pricing{max-width:520px;margin-left:auto;margin-right:auto;padding:44px 42px}
+            .pricing-price{font-size:3.5rem}
+            .pricing-list li{font-size:.88rem;padding:11px 0}
+            .cta{max-width:460px;font-size:1.05rem;padding:20px 28px}
+            .topbar{padding:14px 48px}
+            .topbar-brand{font-size:1.1rem}
+            .topbar-btn{padding:10px 22px;font-size:.75rem}
+            .float-cta{padding:14px 48px 22px}
+            .float-cta .cta{max-width:460px}
+            .faq-q{font-size:.95rem}
+            .faq-a{font-size:.85rem}
+            footer{font-size:.7rem}
+        }
+
+        /* ██████ RESPONSIVE — WIDE DESKTOP (≥1280px) ██████ */
+        @media(min-width:1280px){
+            .container{max-width:960px}
+            .hero h1{font-size:3.5rem}
+            .hero-subtitle{font-size:1.1rem;max-width:600px}
+            .hero-img{max-width:760px}
+            .section{padding:100px 0}
+            .section-title{font-size:2.3rem}
+            .include-card img{height:300px}
+            .benefits-grid{gap:20px}
+            .benefit{padding:24px}
+        }
+    </style>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<nav class="topbar">
+    <div class="topbar-brand"><span>🎨</span> DesignPack</div>
+    <!-- ╔══════════════════════════════════════════════════════════╗
+         ║  🔗 PEGA TU ENLACE DE CHECKOUT HOTMART AQUÍ ABAJO       ║
+         ║  Reemplaza href="TU_ENLACE_HOTMART_AQUI"                ║
+         ╚══════════════════════════════════════════════════════════╝ -->
+    <a href="TU_ENLACE_HOTMART_AQUI" class="topbar-btn" id="cta-top">🔥 Comprar Pack</a>
+</nav>
+
+<!-- ████████████████████████████████████████████████████████████████
+     HERO SECTION
+     ████████████████████████████████████████████████████████████████ -->
+<section class="hero section">
+    <div class="container">
+        <span class="section-label reveal">📦 Producto Digital · Descarga Instantánea</span>
+        <h1 class="reveal"><span class="gradient-text">+1000 Diseños</span> Listos para Imprimir en <em>Poleras</em> y <em>Tazas</em></h1>
+        <p class="hero-subtitle reveal">El mega pack definitivo con diseños de anime, series, videojuegos y cultura pop. Archivos en alta resolución listos para sublimación y DTF.</p>
+
+        <!-- ╔══════════════════════════════════════════════════════════╗
+             ║  🔗 PEGA TU ENLACE DE CHECKOUT HOTMART AQUÍ ABAJO       ║
+             ║  Reemplaza href="TU_ENLACE_HOTMART_AQUI"                ║
+             ╚══════════════════════════════════════════════════════════╝ -->
+        <a href="TU_ENLACE_HOTMART_AQUI" class="cta reveal" id="cta-hero">
+            <span class="ring"></span>⚡ ACCEDER AL MEGA PACK AHORA
+        </a>
+        <span class="cta-sub reveal">Descarga inmediata después del pago</span>
+
+        <img src="hero.png" alt="Mega Pack de diseños anime para poleras y tazas" class="hero-img reveal">
+
+        <div class="hero-tags reveal">
+            <span>Dragon Ball</span><span>One Piece</span><span>Naruto</span><span>Jujutsu Kaisen</span>
+            <span>Marvel</span><span>Demon Slayer</span><span>Pokemon</span><span>+40 categorías</span>
+        </div>
+    </div>
+</section>
+
+<!-- STATS -->
+<div class="stats reveal">
+    <div class="stat"><div class="stat-num gradient-text">1000+</div><div class="stat-label">Diseños</div></div>
+    <div class="stat"><div class="stat-num gradient-text">40+</div><div class="stat-label">Categorías</div></div>
+    <div class="stat"><div class="stat-num gradient-text">PNG·AI·PSD</div><div class="stat-label">Formatos</div></div>
+</div>
+
+<!-- ████████████████████████████████████████████████████████████████
+     ¿QUÉ INCLUYE?
+     ████████████████████████████████████████████████████████████████ -->
+<section class="section">
+    <div class="container">
+        <span class="section-label reveal">¿Qué recibes?</span>
+        <h2 class="section-title reveal">Todo lo que <span class="gradient-text">Incluye</span> el Pack</h2>
+        <p class="section-desc reveal" style="margin-bottom:20px">Un arsenal completo de diseños profesionales organizados y listos para usar.</p>
+
+        <div class="include-cards-wrap">
+        <div class="include-card reveal">
+            <img src="mockup.png" alt="Diseños para poleras anime DTF sublimación">
+            <div class="body">
+                <h3>📁 Pack de Diseños para Poleras</h3>
+                <p>+500 diseños de anime en alta resolución. Archivos PNG con fondo transparente, vectores AI y PDF listos para impresión DTF y serigrafía. Organizados por anime: Dragon Ball, One Piece, Naruto, JJK, Demon Slayer, Bleach, y muchos más.</p>
+                <span class="tag">+500 archivos · PNG · AI · PDF · PSD</span>
+            </div>
+        </div>
+
+        <div class="include-card reveal">
+            <img src="formats.png" alt="Diseños para tazas sublimación">
+            <div class="body">
+                <h3>☕ Pack de Diseños para Tazas</h3>
+                <p>+500 diseños wrap-around listos para sublimación en tazas. 36 categorías: Dragon Ball, Marvel, Pokemon, Disney, Star Wars, Sonic, Los Simpsons, Anime, Series y más. Formato optimizado para impresión directa.</p>
+                <span class="tag">+500 diseños · 36 categorías · JPG · PNG</span>
+            </div>
+        </div>
+        </div><!-- /include-cards-wrap -->
+    </div>
+</section>
+
+<!-- ████████████████████████████████████████████████████████████████
+     BENEFICIOS
+     ████████████████████████████████████████████████████████████████ -->
+<section class="section" style="padding-top:0">
+    <div class="container">
+        <span class="section-label reveal">Ventajas</span>
+        <h2 class="section-title reveal">¿Por qué este <span class="gradient-text">Pack</span>?</h2>
+        <div class="benefits-grid">
+            <div class="benefit reveal"><div class="benefit-icon">⚡</div><div><h3>Descarga Instantánea</h3><p>Acceso inmediato después del pago. Empieza a imprimir hoy mismo.</p></div></div>
+            <div class="benefit reveal"><div class="benefit-icon">🖨️</div><div><h3>Listo para Imprimir</h3><p>Archivos en alta resolución optimizados para DTF, sublimación y serigrafía.</p></div></div>
+            <div class="benefit reveal"><div class="benefit-icon">📂</div><div><h3>Múltiples Formatos</h3><p>PNG transparente, vectores AI, PDF editables y archivos PSD con capas.</p></div></div>
+            <div class="benefit reveal"><div class="benefit-icon">🏷️</div><div><h3>Uso Comercial</h3><p>Vende tus poleras y tazas sin límites. Ideal para emprendedores.</p></div></div>
+            <div class="benefit reveal"><div class="benefit-icon">🎨</div><div><h3>+40 Categorías</h3><p>Anime, Marvel, Disney, Series, Videojuegos, Pokémon y mucho más.</p></div></div>
+            <div class="benefit reveal"><div class="benefit-icon">🔄</div><div><h3>Actualizaciones</h3><p>Acceso a nuevos diseños que se agreguen al pack sin costo extra.</p></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- CATEGORÍAS SCROLL -->
+<section class="section" style="padding-top:0;padding-bottom:30px">
+    <div class="container">
+        <span class="section-label reveal">Categorías</span>
+        <h2 class="section-title reveal">Diseños de los <span class="gradient-text">Más Populares</span></h2>
+    </div>
+    <div class="cat-scroll">
+        <span class="cat-chip active">🔥 Dragon Ball</span>
+        <span class="cat-chip">⚓ One Piece</span>
+        <span class="cat-chip">🍥 Naruto</span>
+        <span class="cat-chip">👁️ Jujutsu Kaisen</span>
+        <span class="cat-chip">🗡️ Demon Slayer</span>
+        <span class="cat-chip">🦸 Marvel</span>
+        <span class="cat-chip">⚡ Pokémon</span>
+        <span class="cat-chip">🏰 Disney</span>
+        <span class="cat-chip">⭐ Star Wars</span>
+        <span class="cat-chip">🎮 Videojuegos</span>
+        <span class="cat-chip">📺 Los Simpsons</span>
+        <span class="cat-chip">🎵 Sonic</span>
+        <span class="cat-chip">🥊 Baki</span>
+        <span class="cat-chip">⚔️ Bleach</span>
+        <span class="cat-chip">🏐 Haikyuu</span>
+        <span class="cat-chip">🎭 JoJo's</span>
+        <span class="cat-chip">🐉 DanDaDan</span>
+        <span class="cat-chip">💀 Tokyo Ghoul</span>
+    </div>
+</section>
+
+<!-- ████████████████████████████████████████████████████████████████
+     TESTIMONIOS
+     ████████████████████████████████████████████████████████████████ -->
+<section class="section">
+    <div class="container">
+        <span class="section-label reveal">Prueba Social</span>
+        <h2 class="section-title reveal">Lo que dicen quienes ya <span class="gradient-text">Compraron</span></h2>
+        <div class="reviews-wrap" style="margin-top:20px">
+            <div class="review reveal">
+                <div class="review-stars">★★★★★</div>
+                <p>Increíble pack. Tengo un negocio de poleras anime y este pack me solucionó la vida. Los diseños son de altísima calidad y ya vienen listos para DTF. Recuperé la inversión con 2 poleras vendidas.</p>
+                <div class="review-author"><div class="review-avatar">A</div><div><div class="review-name">Andrés M.</div><div class="review-handle">Emprendedor textil · Chile</div></div></div>
+            </div>
+            <div class="review reveal">
+                <div class="review-stars">★★★★★</div>
+                <p>Los diseños de tazas son espectaculares. Tengo 36 categorías para ofrecer a mis clientes. Valen cada peso invertido, la variedad es brutal.</p>
+                <div class="review-author"><div class="review-avatar">P</div><div><div class="review-name">Paola R.</div><div class="review-handle">Sublimación de tazas · México</div></div></div>
+            </div>
+            <div class="review reveal">
+                <div class="review-stars">★★★★★</div>
+                <p>Los archivos vienen super organizados por carpetas y los formatos son perfectos. PNG, AI y PSD. Recomendado 100% si tienes negocio de estampado.</p>
+                <div class="review-author"><div class="review-avatar">C</div><div><div class="review-name">Carlos V.</div><div class="review-handle">Serigrafía · Colombia</div></div></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ████████████████████████████████████████████████████████████████
+     PRICING
+     ████████████████████████████████████████████████████████████████ -->
+<section class="section" id="precio">
+    <div class="container">
+        <div class="urgency reveal">
+            <p>🔥 Precio de lanzamiento termina en: <strong id="timer">23:59:59</strong></p>
+        </div>
+
+        <div class="pricing reveal">
+            <div class="pricing-badge">OFERTA</div>
+            <span class="section-label" style="margin-bottom:14px">⭐ Mega Pack Completo</span>
+            <div class="pricing-old">$29.990</div>
+            <div class="pricing-price gradient-text"><span class="cur">$</span>9.990</div>
+            <p class="pricing-desc">Pago único · Acceso de por vida · Sin suscripciones</p>
+            <ul class="pricing-list">
+                <li>+500 diseños para poleras (PNG, AI, PDF, PSD)</li>
+                <li>+500 diseños para tazas (JPG, PNG)</li>
+                <li>+40 categorías (Anime, Marvel, Disney, Series...)</li>
+                <li>Archivos en alta resolución, listos para imprimir</li>
+                <li>Uso comercial incluido</li>
+                <li>Descarga instantánea</li>
+                <li>Actualizaciones futuras sin costo extra</li>
+            </ul>
+
+            <!-- ╔══════════════════════════════════════════════════════════╗
+                 ║  🔗 PEGA TU ENLACE DE CHECKOUT HOTMART AQUÍ ABAJO       ║
+                 ║  Reemplaza href="TU_ENLACE_HOTMART_AQUI"                ║
+                 ╚══════════════════════════════════════════════════════════╝ -->
+            <a href="TU_ENLACE_HOTMART_AQUI" class="cta" id="cta-price">
+                <span class="ring"></span>🔥 COMPRAR MEGA PACK — $9.990
+            </a>
+            <span class="cta-sub">🔒 Pago 100% seguro vía Hotmart</span>
+        </div>
+
+        <div class="guarantee reveal">
+            <div class="guarantee-icon">🛡️</div>
+            <div>
+                <h4>Garantía de 7 días</h4>
+                <p>Si no quedas satisfecho con el pack, te devolvemos el 100% de tu dinero. Sin preguntas.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ████████████████████████████████████████████████████████████████
+     FAQ
+     ████████████████████████████████████████████████████████████████ -->
+<section class="section" style="padding-top:10px">
+    <div class="container">
+        <h2 class="section-title reveal">Preguntas <span class="gradient-text">Frecuentes</span></h2>
+        <div style="margin-top:16px">
+            <div class="faq reveal"><div class="faq-q" onclick="toggleFaq(this)">¿Cómo recibo los archivos? <i>+</i></div><div class="faq-a">Inmediatamente después del pago recibirás un enlace de descarga en tu correo electrónico. Es un producto 100% digital.</div></div>
+            <div class="faq reveal"><div class="faq-q" onclick="toggleFaq(this)">¿En qué formatos vienen los diseños? <i>+</i></div><div class="faq-a">Los diseños para poleras vienen en PNG (fondo transparente), AI (vector editable), PDF y PSD (con capas). Los diseños de tazas vienen en JPG y PNG de alta resolución.</div></div>
+            <div class="faq reveal"><div class="faq-q" onclick="toggleFaq(this)">¿Puedo usarlos para vender mis productos? <i>+</i></div><div class="faq-a">¡Sí! El pack incluye uso comercial. Puedes imprimir y vender tus poleras y tazas sin restricciones. Lo que no puedes hacer es revender los archivos digitales.</div></div>
+            <div class="faq reveal"><div class="faq-q" onclick="toggleFaq(this)">¿Sirven para DTF, sublimación y serigrafía? <i>+</i></div><div class="faq-a">Sí, los archivos están optimizados para todos los métodos de impresión: DTF, sublimación, serigrafía y transfer. Los archivos de poleras incluyen versiones con colores separados para serigrafía.</div></div>
+            <div class="faq reveal"><div class="faq-q" onclick="toggleFaq(this)">¿Qué pasa si sale un diseño nuevo? <i>+</i></div><div class="faq-a">Con tu compra obtienes acceso a actualizaciones futuras sin costo extra. Cuando se agreguen nuevos diseños al pack, podrás descargarlos.</div></div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="section" style="padding-top:0">
+    <div class="container">
+        <!-- ╔══════════════════════════════════════════════════════════╗
+             ║  🔗 PEGA TU ENLACE DE CHECKOUT HOTMART AQUÍ ABAJO       ║
+             ║  Reemplaza href="TU_ENLACE_HOTMART_AQUI"                ║
+             ╚══════════════════════════════════════════════════════════╝ -->
+        <a href="TU_ENLACE_HOTMART_AQUI" class="cta reveal" id="cta-final">
+            <span class="ring"></span>⚡ DESCARGAR EL MEGA PACK AHORA
+        </a>
+        <span class="cta-sub reveal">+1000 diseños · Descarga instantánea · Uso comercial</span>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 DesignPack. Todos los derechos reservados.</p>
+    <p style="margin-top:4px">Producto digital distribuido por Hotmart</p>
+</footer>
+
+<!-- FLOATING CTA -->
+<div class="float-cta" id="floatCta">
+    <!-- ╔══════════════════════════════════════════════════════════╗
+         ║  🔗 PEGA TU ENLACE DE CHECKOUT HOTMART AQUÍ ABAJO       ║
+         ║  Reemplaza href="TU_ENLACE_HOTMART_AQUI"                ║
+         ╚══════════════════════════════════════════════════════════╝ -->
+    <a href="TU_ENLACE_HOTMART_AQUI" class="cta" id="cta-float">
+        <span class="ring"></span>🔥 COMPRAR MEGA PACK — $9.990
+    </a>
+</div>
+
+<script>
+// Scroll reveal animations
+const obs=new IntersectionObserver((entries)=>{entries.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('in'),i*60);obs.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+// Floating CTA toggle
+const heroC=document.getElementById('cta-hero'),fCta=document.getElementById('floatCta');
+new IntersectionObserver(([e])=>{fCta.classList.toggle('show',!e.isIntersecting)},{threshold:0}).observe(heroC);
+
+// Countdown (24h persistent)
+!function(){let e=localStorage.getItem('dp_end');const n=Date.now();(!e||parseInt(e)<=n)&&(e=n+864e5,localStorage.setItem('dp_end',e));e=parseInt(e);!function t(){const d=Math.max(0,e-Date.now()),h=String(Math.floor(d/36e5)).padStart(2,'0'),m=String(Math.floor(d%36e5/6e4)).padStart(2,'0'),s=String(Math.floor(d%6e4/1e3)).padStart(2,'0');document.getElementById('timer').textContent=h+':'+m+':'+s;d>0&&requestAnimationFrame(t)}()}();
+
+// FAQ accordion
+function toggleFaq(el){el.classList.toggle('open');el.nextElementSibling.classList.toggle('open')}
+</script>
+</body>
+</html>
